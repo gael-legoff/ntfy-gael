@@ -23,6 +23,9 @@ attachment-cache-dir: "/var/snap/ntfy-gael/common/attachments"
 
 `sudo snap restart ntfy-gael.ntfy-serve`
 
+**2026-12-30**
+* v2.41.0 available on amd64 and arm64
+
 **2026-12-23**
 * v2.39.0 available on amd64 and arm64
 
